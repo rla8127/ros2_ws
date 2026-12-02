@@ -2,6 +2,8 @@
 
 검증일: 2026-12-02
 
+> 학습 계획: [ROADMAP.md](ROADMAP.md)
+
 ## 빠른 시작 (새 Vast.ai 인스턴스, Ubuntu 22.04 + NVIDIA + Selkies)
 
 ```bash
